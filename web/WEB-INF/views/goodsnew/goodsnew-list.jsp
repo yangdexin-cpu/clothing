@@ -49,17 +49,18 @@
                 <td>
                   <div class="btn-group btn-group-sm">
                     <a href="${pageContext.request.contextPath}/goodsnew/detail.action?id=${goodsNew.id}"
-                       class="btn btn-info">
-                      <i class="fas fa-info-circle"></i> 详情
+                       class="btn btn-info" title="详情" data-toggle="tooltip">
+                      <i class="fas fa-info-circle"></i>
                     </a>
                     <a href="${pageContext.request.contextPath}/goodsnew/edit.action?id=${goodsNew.id}"
-                       class="btn btn-warning">
-                      <i class="fas fa-edit"></i> 编辑
+                       class="btn btn-warning" title="编辑" data-toggle="tooltip">
+                      <i class="fas fa-edit"></i>
                     </a>
                     <a href="${pageContext.request.contextPath}/goodsnew/delete.action?id=${goodsNew.id}"
                        class="btn btn-danger"
-                       onclick="return confirm('确认删除该商品吗？')">
-                      <i class="fas fa-trash-alt"></i> 删除
+                       onclick="return confirm('确认删除该商品吗？')"
+                       title="删除" data-toggle="tooltip">
+                      <i class="fas fa-trash-alt"></i>
                     </a>
                   </div>
                 </td>
