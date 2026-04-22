@@ -1,4 +1,9 @@
 :root {
-    --theme-color-primary: #0074d9;
+    --theme-color-primary: #ff6b35;
+    --theme-color-secondary: #ff8c42;
+    --theme-color-accent: #e63946;
+    --theme-color-dark: #cc2936;
+    --theme-color-light: #ffd6a5;
+    --theme-color-background: #fff8f0;
     --mall-content-width: 1280px;
 }
