@@ -1,0 +1,20 @@
+.mall-body {
+    padding: 2rem;
+    background-color: #f8f9fa;
+}
+
+.card {
+    max-width: 600px;
+    margin: auto;
+    border-radius: 0.5rem;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+.form-control, .form-select {
+    border-radius: 0.4rem;
+}
+
+.btn {
+    border-radius: 0.4rem;
+    padding: 0.5rem 1.2rem;
+}

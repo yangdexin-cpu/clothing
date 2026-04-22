@@ -1,0 +1,135 @@
+/* ============ 全局样式 ============ */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right bottom, #eef2f3, #d0dde7);
+    margin: 0;
+    padding: 0;
+    color: #333;
+    font-size: 16px;
+}
+/* ============ 主体内容容器 ============ */
+.mall-body {
+    padding: 40px 20px;
+}
+
+.user-management {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    padding: 40px;
+}
+
+/* ============ 标题样式 ============ */
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 32px;
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+/* ============ 表单区域 ============ */
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+input[type="text"] {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 220px;
+    font-size: 15px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input[type="text"]:focus {
+    border-color: #2575fc;
+    box-shadow: 0 0 5px rgba(37, 117, 252, 0.4);
+    outline: none;
+}
+
+button[type="submit"],
+.btn-success {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: #2575fc;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button[type="submit"]:hover,
+.btn-success:hover {
+    background-color: #1b5fd1;
+    transform: translateY(-2px);
+}
+
+/* ============ 表格容器 ============ */
+.table-responsive-full {
+    overflow: auto;
+    max-height: calc(100vh - 300px);
+    -webkit-overflow-scrolling: touch;
+}
+
+.table-responsive-full table {
+    width: 100%;
+    min-width: 1200px;
+    border-collapse: collapse;
+    font-size: 15px;
+    background-color: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.table-responsive-full thead {
+    background: linear-gradient(to right, #2575fc, #6a11cb);
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.table-responsive-full th,
+.table-responsive-full td {
+    padding: 14px;
+    text-align: center;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+.table-responsive-full tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* ============ 操作按钮组 ============ */
+.table-responsive-full .btn-group a {
+    margin: 0 6px;
+    transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+.table-responsive-full .btn-group a:hover {
+    transform: scale(1.1);
+}
+
+.btn-info {
+    background-color: #17a2b8;
+}
+
+.btn-warning {
+    background-color: #ffc107;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}

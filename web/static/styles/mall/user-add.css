@@ -1,0 +1,22 @@
+.container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+.card {
+    border-radius: 0.5rem;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+.form-control, .form-select {
+    border-radius: 0.4rem;
+}
+
+.btn {
+    border-radius: 0.4rem;
+    padding: 0.5rem 1.2rem;
+}
+
+.alert {
+    margin-top: 1rem;
+}
