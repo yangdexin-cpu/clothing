@@ -354,11 +354,10 @@
 
 .card .card-img-top {
     width: 100%;
-    aspect-ratio: 3/4;
-    min-height: 280px;
+    height: 180px;
     object-fit: contain;
     background: linear-gradient(180deg, #fff8f0 0%, #ffecd8 100%);
-    padding: 20px;
+    padding: 15px;
     transition: transform 0.5s ease, background 0.3s ease;
 }
 

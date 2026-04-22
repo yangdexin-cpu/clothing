@@ -74,8 +74,8 @@
     <div class="area-title">新款服装-杨得欣</div>
     <div class="goods-area container-fluid">
         <div class="row g-4">
-            <c:forEach items="${goodsList}" var="goods" begin="0" end="6">
-                <div class="col-md-6 col-sm-12 mb-4 d-flex justify-content-center">
+            <c:forEach items="${goodsList}" var="goods" begin="0" end="5">
+                <div class="col-md-4 col-sm-6 mb-4 d-flex justify-content-center">
                     <div class="card h-100 w-100">
                         <img src="${pageContext.servletContext.contextPath}${goods.goodsSkuList[0].goodsSkuImgList[0].image}"
                              class="card-img-top" alt="${goods.name}">
